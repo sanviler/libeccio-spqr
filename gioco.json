@@ -1,0 +1,23 @@
+{
+ "id": "spqr",
+ "nome": "Libeccio - SPQR",
+ "titolo": "SPQR",
+ "nomeBreve": "SPQR",
+ "file": "SPQR.html",
+ "versione": "1.0",
+ "descrizione": "SPQR, videogioco originale di congiure e indagini nella Roma repubblicana, per PC, telefono e tablet. Si smaschera una congiura contro il Senato tra i colli e i vicoli della città, con orazioni in Senato, sussurri alle terme, inseguimenti in biga, incursioni nelle domus sorvegliate dalle oche, auspici da interpretare e corse al circo. Grafica disegnata dal codice, musica e suoni sintetizzati, tastiera e mouse oppure comandi touch.",
+ "salvataggi": "spqr.",
+ "cache": "spqr-",
+ "sfondo": "#140c0d",
+ "nomi": {
+  "capo": "Patrono",
+  "rivale": "Sosia",
+  "agenzia": "Ufficio delle Acque",
+  "ufficio": "Ufficio",
+  "direzione": "Fabia Sesta"
+ },
+ "colori": {"ink":"#1a1012","deep":"#2a1518","sea":"#7d4a38","line":"#8a5a44","mute":"#cbb39a","bone":"#f7eedd","yellow":"#eebf52","red":"#e2503a","green":"#86b86a"},
+ "moduli": {},
+ "rivaleDalCaso": 1,
+ "usa": ["finestre","note","casi","risorsa"]
+}

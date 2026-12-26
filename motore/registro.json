@@ -1,0 +1,7 @@
+{
+ "modello": {"salvataggi": "modello.", "cache": "modello-", "repo": null},
+ "covert-operation": {"salvataggi": "libeccio.", "cache": "libeccio-", "repo": "libeccio-covert-operations"},
+ "oiccebil-mystery": {"salvataggi": "oiccebil.", "cache": "oiccebil-", "repo": "libeccio-oiccebils-mystery"},
+ "arrrrr": {"salvataggi": "arrrrr.", "cache": "arrrrr-", "repo": "libeccio-arrrrr"},
+ "spqr": {"salvataggi": "spqr.", "cache": "spqr-", "repo": "libeccio-spqr"}
+}

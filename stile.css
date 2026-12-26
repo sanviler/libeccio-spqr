@@ -1,0 +1,60 @@
+/* SPQR: rosso pompeiano, nero, avorio e oro. I titoli usano Cinzel (OFL), al posto del Bodoni del core */
+@font-face{font-family:'Bodoni Moda';font-weight:400 900;font-style:normal;src:url(font/cinzel.woff2) format('woff2')}
+@font-face{font-family:'Bodoni Moda';font-weight:400 900;font-style:italic;src:url(font/cinzel.woff2) format('woff2')}
+:root{--ink:#1a0e0d;--panel:#2b1513f4;--panel2:#5a2219;--line:#96603f;--mute:#d9bd9f;--bone:#f9efdd;--yellow:#f0c052;--red:#ff7a5c;--green:#96c878}
+html,body{background:#140c0d}
+h1,h2,h3{font-weight:600;font-style:normal!important;letter-spacing:.01em}h2{font-size:31px;line-height:1.12}h3{font-size:22px}
+button:hover:not(:disabled){background:#7a3022}
+button.pri{color:#2b1203}button.pri:hover:not(:disabled){background:#ffd36e}
+button.dan{color:#ffc0b0}
+.panel{border:1px solid var(--line);box-shadow:inset 0 0 0 5px #2b1513,inset 0 0 0 6px #96603f77}
+#logo h1{font-size:172px;line-height:.95;letter-spacing:.02em;color:#f9efdd;text-shadow:0 4px 0 #8c2a1e,0 10px 30px #1b0510cc}
+#logo{top:58px}#logo p{text-shadow:0 2px 8px #1b0510,0 0 14px #1b0510}
+#menu{top:330px}#menu button{text-shadow:0 2px 6px #1b0510}#menu button:hover:not(:disabled),#menu button:focus-visible{background:#2b1513aa}
+#top{background:#4a1a14f7;border-bottom:2px solid #c99a4a}#nav{background:#2b1513f7}
+#top .op{font-size:20px;font-style:normal}
+#ph i{background:#7a4230}
+.act{background:#3a1b16f2}
+.node .f{background:#5a2219 center/cover;font-size:38px}
+#tr div{background:#1c0f0d}
+.sp{background:#1c0f0d;border:1px solid #6b3c2a}
+.ce.on{background:#7a3022}
+#modal{background:#140808cc}
+.dlg{background:#3a1814;border:1px solid var(--line);border-top:6px solid #c99a4a}
+/* i dispacci sono lastre di marmo */
+.dlg.tel{background:#eee2cb linear-gradient(112deg,transparent 0 22%,#d8c4a266 23%,transparent 26% 58%,#d8c4a255 59%,transparent 63%);color:#38150f;border-color:#b99c78;border-top-color:#a3301f}
+.dlg.tel .mute{color:#75492f}.dlg.tel.bad{border-top-color:#2a0f0c}
+.dlg.tel button:not(.pri){color:#38150f;background:#dcc7a0;border-color:#a87a52}.dlg.tel button.pri{background:#9c2f22;color:#fff5e2;border-color:#9c2f22}.dlg.tel button.pri:hover:not(:disabled){background:#b8402f}
+.dlg.tel .yel{color:#84470a}.dlg.tel .red{color:#a3281a}.dlg.tel .grn{color:#3f6a2a}
+.clue{border-top:1px solid #a8794a66}
+textarea{background:#1c0f0d}
+.pips i{background:#7a4230}
+.log{border-bottom:1px solid #6b3c2a}
+.trc i{background:#6b3c2a}.tk i{background:#1c0f0d}
+/* sulla pianta di marmo i nomi sono incisi in rosso scuro */
+.pin{color:#4a130c;font-size:18px;font-weight:600;text-shadow:0 0 3px #f6ecd8,0 0 6px #f6ecd8,0 0 9px #f6ecd8}
+.pin i{border-color:#7a2a20;background:#f9efdd}.pin:hover i,.pin.on i{border-color:#d3301c}.pin.here i{background:#c22a18;border-color:#5a160e}.pin small,.pin small.red,.pin small.yel{color:#8c2010;font-weight:600}.pin.off{opacity:.66}
+.rosa svg path[fill="#234754"]{fill:#7a3022}.rosa svg path[fill="#3f7d66"]{fill:#6f9a56}.rosa svg circle{stroke:#96603f}
+/* toni dell'orazione, frusta */
+.t .tb.rg1,.t .tb.rg2,.t .tb.rg3{width:84px;height:84px;font-size:17px;bottom:22px}.t .tb.rg1{left:18px}.t .tb.rg2{left:112px}.t .tb.rg3{left:206px}
+.t .tb.scatto{right:92px;bottom:176px}
+/* telefono */
+.m h2{font-size:24px}.m h3{font-size:19px}
+.m .foot{background:linear-gradient(transparent,#2b1513 35%)}
+.m #logo h1{font-size:82px}.m #logo{top:6px}.m #menu button{background:#2b1513c4}.m.port #logo{top:34px}.m.port #logo h1{font-size:112px}
+.m #menu{top:134px}.m.port #menu{top:auto}
+.m .mlist{background:#2b1513ee}.m .rosa{background:#2b1513cc}.m .pk,.m #kb{background:#2b1513}
+.m .pin{font-size:14px}
+.t .tb{background:#2b1513b8;border:2px solid #d9bd9faa}.t .tb:hover:not(:disabled){background:#2b1513b8}.t .tb.d,.t .tb.d:hover{color:#2b1203}
+#stk::before{border:2px solid #d9bd9f88;background:#2b151366}#stk b{background:#f9efdd88;border:2px solid #f9efdd}
+.m.port #top .op{display:none}.m.port #top{justify-content:space-between}
+@media (max-height:330px),(max-width:330px){.t .tb.rg1,.t .tb.rg2,.t .tb.rg3{width:70px;height:70px;font-size:15px;bottom:12px}.t .tb.rg2{left:96px}.t .tb.rg3{left:174px}}
+.acts .act:disabled{opacity:1;background:#2c1512f4;border-color:#6b3c2a}.acts .act:disabled b,.acts .act:disabled span,.acts .act:disabled small{color:#b08d72}
+.m:not(.port) .ag{grid-template-columns:62px 1fr}.m:not(.port) .ag img{width:62px}.m:not(.port) .ag h3{font-size:16px}.m:not(.port) .ag .pips i{width:7px;height:7px;margin-left:2px}
+/* il titolo ha una Q con lo strascico; il testo del quartiere poggia su una lastra scura */
+#logo p{margin-top:24px}.m #logo p{margin-top:8px;font-size:15px}.m:not(.port) #logo h1{font-size:66px}.m:not(.port) #logo p{max-width:440px;line-height:1.25}.m.port #logo p{margin-top:14px;font-size:17px}
+.cityhd{background:#2b1513d9;padding:14px 20px 16px;left:24px;max-width:500px;border-left:4px solid #c99a4a}
+.m .cityhd{padding:7px 10px 9px;left:8px;width:calc(42% - 18px);max-width:none;box-sizing:border-box;font-size:15px;line-height:1.25}.m.port .cityhd{left:10px;right:10px;width:auto}
+body:not(.m) .rosa{background:#2b1513d0}
+.t .tb.a2{font-size:16px}
+.m.port .cityhd{top:8px}.m.port .cityhd h2{font-size:26px;line-height:1.1}.m.port .cityhd p{margin-top:2px;line-height:1.2}.m.port .acts{height:min(60%,440px)}

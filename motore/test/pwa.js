@@ -1,0 +1,9 @@
+/* versione installabile: funziona senza rete; rotazione a meta' missione; iPad */
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
+const root=require('./_gioco').web,ty={html:'text/html',js:'text/javascript',png:'image/png',webmanifest:'application/manifest+json'};
+(async()=>{const sv=http.createServer((q,r)=>{const f=path.join(root,q.url==='/'?'index.html':q.url.slice(1));if(!fs.existsSync(f)){r.writeHead(404);return r.end();}r.writeHead(200,{'content-type':ty[f.split('.').pop()]});r.end(fs.readFileSync(f));}).listen(8123);
+const b=await chromium.launch();const c=await b.newContext({viewport:{width:390,height:664},isMobile:true,hasTouch:true});const p=await c.newPage();const er=[];p.on('pageerror',e=>er.push(e.stack));await p.goto('http://localhost:8123/');await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForTimeout(900);
+await p.evaluate(()=>newCareer('nives',1,'campagna'));await c.setOffline(true);sv.close();sv.closeAllConnections();await p.reload();await p.waitForTimeout(500);console.log('senza rete:',await p.evaluate(()=>[document.querySelector('#logo h1').innerText,!document.querySelector('[data-a=cont]').disabled]));await p.tap('[data-a=cont]');
+await p.evaluate(()=>launch('infil',0));await p.waitForTimeout(200);const a=await p.evaluate(()=>[View.rot,W,H]);await p.setViewportSize({width:750,height:342});await p.waitForTimeout(400);console.log('rotazione',a,await p.evaluate(()=>[View.rot,W,H,S.paused,!!S.mission]));
+for(const[w,h]of[[1180,820],[820,1180]]){await p.evaluate(()=>{S.mission=null;touchUI();go('rete')});await p.setViewportSize({width:w,height:h});await p.waitForTimeout(400);await p.screenshot({path:`/tmp/i${w}a.jpg`});await p.evaluate(()=>launch('infil',0));await p.waitForTimeout(400);await p.screenshot({path:`/tmp/i${w}b.jpg`});}
+console.log('errori',er);await b.close();})();

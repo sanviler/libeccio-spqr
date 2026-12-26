@@ -1,0 +1,7 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({args:['--autoplay-policy=no-user-gesture-required']});const p=await b.newPage({viewport:{width:1280,height:720}});const er=[];p.on('pageerror',e=>er.push(e.stack));p.on('console',m=>m.type()==='error'&&er.push(m.text()));
+p.setDefaultTimeout(4000);await p.goto('file://'+require('./_gioco').file);await p.waitForTimeout(700);const s=n=>p.screenshot({path:`/tmp/s_${n}.jpg`,type:'jpeg',quality:80});
+await s('title');await p.click('[data-a=camp]');await p.waitForTimeout(300);await s('new');await p.click('#ok');await p.waitForTimeout(300);await s('brief');await p.click('#go');await p.waitForTimeout(300);await p.click('.bt .pri');await p.waitForTimeout(300);await s('map');
+await p.evaluate(()=>{for(let i=0;i<9;i++)giveClue({city:C().loc});go('citta')});await p.waitForTimeout(400);await s('city');await p.evaluate(()=>{giveTrait(0,'',false);giveTrait(0,'',false);go('rete')});await p.waitForTimeout(300);await s('net');await p.evaluate(()=>go('cifra'));await p.waitForTimeout(300);await s('cif');
+for(const[k,h]of[['radio'],['foto'],['pedina'],['infil',0]]){await p.evaluate(([k,h])=>{window.__manual=true;launch(k,h)},[k,h]);await p.evaluate(()=>{for(let i=0;i<240;i++){step(1/60);if(!S.mission)break;}if(S.mission){Input.mx=760;Input.my=260;paintAll(1);}});await s(k);await p.evaluate(()=>{S.mission=null;Audio_.stopLoops();window.__manual=false;go('citta')});}
+console.log('errori',er);await b.close();})();
